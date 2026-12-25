@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented in this file.
 
+## [1.1.0] - 2026-12-25
+
+### Added
+- **DGX Liquid-Cooling Thermal & CDU Flow Calculator (`nvidiadc/cooling.py`, #4, #7):** Models PG25 water-glycol CDU flow rate (LPM), liquid/air heat rejection split, ΔT, and facility PUE power for high-density racks.
+- **GPU Cluster Checkpoint I/O & MTBF Goodput Estimator (`nvidiadc/goodput.py`, #5, #8):** Computes cluster MTBF, Young-Daly optimal checkpoint interval, and Effective Training Time Ratio (ETTR).
+
 ## [1.0.0] - 2026-12-25
 
 ### Added
