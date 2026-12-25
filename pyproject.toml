@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nvidiadc-toolkit"
+version = "1.0.0"
+description = "NVIDIA Data Center AI Factory Sizing and GPU Fabric Health Auditor"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+nvidiadc-cli = "nvidiadc.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["nvidiadc*"]
